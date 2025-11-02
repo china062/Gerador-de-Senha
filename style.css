@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c1c0ae;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 500px;
+    height: auto;
+    padding: 30px;
+    background-color: #3e4b51;
+    border-radius: 10px;
+}
+
+.options {
+    background-color: #6f737e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 200px;
+    width: 400px;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.checkbox {
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #89a09a;
+    color: white;
+    cursor: pointer;
+}
+
+#inputNumber {
+    width: 50px;
+    text-align: center;
+}
+
+#senhaGerada {
+    text-align: center;
+}

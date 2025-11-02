@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Gerador de Senha</h2>
+        <input type="text" name="senhaGerada" id="senhaGerada" placeholder="A senha será gerada aqui...">
+        <button name="geradorDeSenha" id="gerarSenha">Gerar</button>
+        <div class="options">
+            <p>Opções para sua senha:</p>
+            <div class="qntdChars">
+                <label for="number">Quantos caracteres deseja ter na sua senha?</label>
+                <input type="number" name="qntdNumeros" id="inputNumber">
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" name="addMaiusculas" id="checkUperCase">
+                <label for="">Deseja incluir letras maiúsculas?</label>
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" name="addNumeros" id="checkNumber">
+                <label for="">Deseja incluir números?</label>
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" name="addCaracteresEspeciais" id="checkCharsSpecial">
+                <label for="">Deseja incluir caracteres especiais?</label>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
